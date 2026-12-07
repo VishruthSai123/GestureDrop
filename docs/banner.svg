@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-label="GestureDrop — grab a file in the air, drop it on another phone">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050509"/>
+      <stop offset="0.55" stop-color="#090910"/>
+      <stop offset="1" stop-color="#0D0D18"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.7" stop-color="#E0E7FF"/>
+      <stop offset="1" stop-color="#A5B4FC"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <radialGradient id="glowIndigo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.30"/>
+      <stop offset="0.55" stop-color="#6366F1" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="cardShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="520" fill="url(#bg)"/>
+  <rect width="1600" height="520" fill="url(#grid)"/>
+  <ellipse cx="1300" cy="250" rx="420" ry="320" fill="url(#glowIndigo)"/>
+  <ellipse cx="1050" cy="470" rx="360" ry="240" fill="url(#glowViolet)"/>
+
+  <!-- top-left label -->
+  <g>
+    <rect x="110" y="82" width="338" height="38" rx="19" fill="#101019" stroke="#27272A"/>
+    <circle cx="133" cy="101" r="4" fill="#34D399"/>
+    <text x="150" y="107" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" font-weight="600" letter-spacing="2.2" fill="#A1A1AA">ON-DEVICE AI · ANDROID</text>
+  </g>
+
+  <!-- wordmark -->
+  <text x="108" y="236" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="96" font-weight="700" letter-spacing="-3" fill="url(#title)">GestureDrop</text>
+
+  <!-- tagline -->
+  <text x="112" y="306" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="33" font-weight="400" fill="#A1A1AA">Grab a file in the air.</text>
+  <text x="112" y="350" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="33" font-weight="600" fill="#E4E4E7">Drop it on another phone.</text>
+
+  <!-- value props -->
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" font-weight="600" letter-spacing="1.6" fill="#71717A">
+    <text x="112" y="430">HAND TRACKING</text>
+    <circle cx="268" cy="425" r="3" fill="#3F3F46"/>
+    <text x="288" y="430">PEER-TO-PEER</text>
+    <circle cx="432" cy="425" r="3" fill="#3F3F46"/>
+    <text x="452" y="430">END-TO-END ENCRYPTED</text>
+  </g>
+
+  <!-- hand constellation -->
+  <g transform="translate(1050 55)">
+    <circle cx="250" cy="225" r="196" fill="none" stroke="#27272A" stroke-width="1.5"/>
+    <circle cx="250" cy="225" r="158" fill="none" stroke="#3F3F46" stroke-width="1" stroke-dasharray="3 9"/>
+    <circle cx="250" cy="225" r="118" fill="url(#glowIndigo)"/>
+
+    <!-- connection lines -->
+    <g fill="none" stroke="url(#accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.72">
+      <path d="M 120 300 L 88 262 L 64 232 L 50 210 L 42 192"/>
+      <path d="M 120 300 L 104 228 L 98 182 L 96 150 L 98 124"/>
+      <path d="M 104 228 L 138 218 L 142 168 L 146 134 L 151 108"/>
+      <path d="M 138 218 L 174 224 L 184 180 L 191 148 L 198 124"/>
+      <path d="M 174 224 L 204 236 L 220 198 L 230 168 L 240 143"/>
+      <path d="M 120 300 L 204 236"/>
+      <path d="M 104 228 L 138 218"/>
+    </g>
+
+    <!-- landmark joints -->
+    <g fill="#C7D2FE">
+      <circle cx="120" cy="300" r="7"/>
+      <circle cx="88" cy="262" r="5"/><circle cx="64" cy="232" r="5"/><circle cx="50" cy="210" r="5"/><circle cx="42" cy="192" r="7"/>
+      <circle cx="104" cy="228" r="5"/><circle cx="98" cy="182" r="5"/><circle cx="96" cy="150" r="5"/><circle cx="98" cy="124" r="7"/>
+      <circle cx="138" cy="218" r="5"/><circle cx="142" cy="168" r="5"/><circle cx="146" cy="134" r="5"/><circle cx="151" cy="108" r="7"/>
+      <circle cx="174" cy="224" r="5"/><circle cx="184" cy="180" r="5"/><circle cx="191" cy="148" r="5"/><circle cx="198" cy="124" r="7"/>
+      <circle cx="204" cy="236" r="5"/><circle cx="220" cy="198" r="5"/><circle cx="230" cy="168" r="5"/><circle cx="240" cy="143" r="7"/>
+    </g>
+    <g fill="#818CF8" filter="url(#softGlow)">
+      <circle cx="42" cy="192" r="8"/><circle cx="98" cy="124" r="8"/><circle cx="151" cy="108" r="8"/>
+      <circle cx="198" cy="124" r="8"/><circle cx="240" cy="143" r="8"/>
+    </g>
+
+    <!-- floating file card inside the palm -->
+    <g transform="translate(122 172) rotate(-8)" filter="url(#cardShadow)">
+      <rect x="0" y="0" width="74" height="92" rx="12" fill="#14141E" stroke="#818CF8" stroke-opacity="0.75" stroke-width="1.5"/>
+      <path d="M 50 0 L 74 24 L 50 24 Z" fill="#1E1B4B" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.5"/>
+      <rect x="14" y="38" width="46" height="4" rx="2" fill="#6366F1" opacity="0.85"/>
+      <rect x="14" y="50" width="36" height="4" rx="2" fill="#52525B"/>
+      <rect x="14" y="62" width="42" height="4" rx="2" fill="#52525B"/>
+      <rect x="14" y="74" width="24" height="4" rx="2" fill="#52525B"/>
+    </g>
+
+    <!-- grab ripples -->
+    <circle cx="250" cy="225" r="96" fill="none" stroke="#818CF8" stroke-opacity="0.28" stroke-width="1.5"/>
+    <circle cx="250" cy="225" r="132" fill="none" stroke="#A78BFA" stroke-opacity="0.12" stroke-width="1.5"/>
+
+    <text x="250" y="446" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="600" letter-spacing="2.4" fill="#52525B">21 LANDMARKS → ONE INTENT</text>
+  </g>
+</svg>
